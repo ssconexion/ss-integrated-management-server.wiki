@@ -16,7 +16,9 @@ We will try to keep this up to date
 - **Qualifiers Automation:** Fully autonomous lobby management for qualifier lobbies (Room creation, map cycling, timer management).
     
 - **Elimination Automation:** State-machine based logic for Head-to-Head matches. Handles **Pick/Ban phases**, **Best-Of logic**, **Tiebreaker enforcement**, and **Win Conditions** without human intervention.
-    
+
+- **It is just IRC!:** There's no need to use the auto-refereeing functions, you can use it like a normal IRC client
+
 - **Panic Protocol:** Built-in fail-safe mechanisms allowing human referees to instantly override automation in case of edge cases or disputes (`!panic` / `>panic_over`).
 
 - **Seamless Integration with Discord:** Bi-directional communication. Control matches, receive live logs, and manage player notifications directly from a dedicated Discord thread.
