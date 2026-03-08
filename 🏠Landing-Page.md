@@ -27,3 +27,10 @@ We will try to keep this up to date
 
 - **Active Development:** Have you noticed something going wrong? Post it over on the Issues page or let me know via Discord! 
 
+# Limitations
+
+- **Usage of osu display names for some things:** Due to the way I do some stuff, a name change can break some stuff, so always make sure to keep it updated
+
+- **Rate limit:** Discord has a heavy rate limit that can be a little annoying. I have some workarounds in mind but I don't like how they look
+
+- **Javier Tebas Medrano:** (ES specific) LaLiga blocking cloudflare ip's could be a potential issue, but as this affects pretty much everything else in the internet if you are located in Spain, I feel like the best way forward is to host this on a VPS somewhere where the justice system is not a fucking joke
