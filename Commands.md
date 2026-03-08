@@ -47,7 +47,7 @@
 - `>undo`: Goes back to last recorded state in case someone messed up
 - `>setscore [scoreRed] [scoreBlue]`: Take a guess
 
-## Qualifiers Stage Manager
+### Qualifiers Stage Manager
 - `!panic`: Stops all the active timers and gets the state machine to a state where it can only be restarted with human intervention. A referee will get in touch with the players and solve anything that cause the panic to start     
 - `>panic_over`: Restarts automation where it left off. Can only be triggered by a referee
 - `>invite`: Iterates through the database list of players assigned to this room and sends `!mp invite #id` commands to Bancho.
