@@ -1,7 +1,27 @@
 ![image](https://methalox.s-ul.eu/07ft7yYW)
 > ⚠️ This wiki is still WIP
 # Welcome to the wiki
-Get started with everything there is to know here
+We will try to keep this up to date
 
+# Key Features
 
+- **Testing Suite:** Lots of tests included to verify all the tournament matches flow
+
+- **Zero-Sheet Dependency:** Eliminates reliance on Google Sheets. All data is persisted in a relational PostgreSQL database to have complete freedom over how we move data around.
+    
+- **Database-First Design:** Centralized truth for all tournament data (Players, Teams, Matches, Maps).
+    
+- **Redundant Score Importing:** Parsing for existing CSV scripts (e.g., [LeoFLT's qualifier script](https://gist.github.com/LeoFLT/2a7e0c3c201a327f022aa5b61b679d3f)) for private runs and a more native one that makes use of osu-api to parse a JSON file. This is enough for our usecase.
+
+- **Qualifiers Automation:** Fully autonomous lobby management for qualifier lobbies (Room creation, map cycling, timer management).
+    
+- **Elimination Automation:** State-machine based logic for Head-to-Head matches. Handles **Pick/Ban phases**, **Best-Of logic**, **Tiebreaker enforcement**, and **Win Conditions** without human intervention.
+    
+- **Panic Protocol:** Built-in fail-safe mechanisms allowing human referees to instantly override automation in case of edge cases or disputes (`!panic` / `>panic_over`).
+
+- **Seamless Integration with Discord:** Bi-directional communication. Control matches, receive live logs, and manage player notifications directly from a dedicated Discord thread.
+    
+- **Dynamic Match Management:** Since we dont have Google Sheets anymore, most of the bracket management is done through Discord and Adminer. The discord part is done here and is often enough, although we recommend to setup adminer to get full control.
+
+- **Active Development:** Have you noticed something going wrong? Post it over on the Issues page or let me know via Discord! 
 
