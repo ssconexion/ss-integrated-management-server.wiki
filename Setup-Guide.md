@@ -45,7 +45,8 @@ RUN apt-get update && apt-get install -y libgssapi-krb5-2 && rm -rf /var/lib/apt
 
 COPY --from=builder /app/out .
 
-ENTRYPOINT ["dotnet", "ss.Integrated.Management.Server.dll"]```
+ENTRYPOINT ["dotnet", "ss.Integrated.Management.Server.dll"]
+```
 
 # How to use?
 
