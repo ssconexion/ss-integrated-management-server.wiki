@@ -29,6 +29,8 @@ We will try to keep this up to date
 
 # Limitations
 
+- **1v1 only:** We are only targetting 1v1 at the moment due to our current database schema. We are not planning to change this in the near future unless we have a demand for it.
+
 - **Usage of osu display names for some things:** Due to the way I do some stuff, a name change can break some stuff, so always make sure to keep it updated
 
 - **Rate limit:** Discord has a heavy rate limit that can be a little annoying. I have some workarounds in mind but I don't like how they look
