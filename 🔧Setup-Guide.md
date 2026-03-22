@@ -2,7 +2,7 @@
 
 - **.NET 9.0 SDK** (or later)
     
-- **PostgreSQL** Server (v13+)
+- **PostgreSQL** Server (v13+) (I used v18)
     
 - Valid `.env` configuration (Refer to `.env.example`).
 
