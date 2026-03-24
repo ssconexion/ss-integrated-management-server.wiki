@@ -26,7 +26,7 @@
 
 ## Dockerfile?
 
-- The one included is pretty ass, we are using this one now:
+- This is the dockerfile included in the repo if for whatever reason you need it
 ```Dockerfile
 FROM mcr.microsoft.com/dotnet/sdk:9.0 AS builder
 
