@@ -36,3 +36,18 @@ We will try to keep this up to date
 - **Rate limit:** Discord has a heavy rate limit that can be a little annoying. I have some workarounds in mind but I don't like how they look
 
 - **Javier Tebas Medrano:** (ES specific) LaLiga blocking cloudflare ip's could be a potential issue, but as this affects pretty much everything else in the internet if you are located in Spain, I feel like the best way forward is to host this on a VPS somewhere where the justice system is not a fucking joke
+
+# Responsible AI usage declaration
+AI has been used during the development of this manager. Here are all the segments where it has been used:
+
+- `OsuApiMatchImporter.cs`: In order to accurately match LeoFLT's parsing script, AI guidance has been used in order to make sure that the translation from javascript (language that I don't know) is exact.
+
+- Some .csv parsing snippets have also been done thanks to AI guidance, mainly because it is my first time dealing with these kind of files
+
+- My shitty regex has been tidied up by AI
+
+- AI has been used in order to solve my doubts when using Google's Constraint Problem Solver tool, because this is also a first in this project
+
+- The original README.md (now gone) was reviewed by AI. As I've said, now it is gone in favor of this wiki where I've written everything down without AI
+
+If something doesn't show up here, you can suppose that it was made by me or a contributor. If you think something is off and it was made by AI and it is not here, please let me know so I can actually review that code and if it is the case, add it here. Regarding contributions, I'd prefer if AI usage is also declared beforehand because it makes my task easier because I know where to look out for hallucinations and stuff
